@@ -1,0 +1,20 @@
+Fluxo de Funcionamento do Angular – Resumo
+O Angular inicia a aplicação pelo arquivo main.ts, que carrega o módulo principal AppModule.
+
+O AppModule declara os componentes e importa os módulos necessários para o funcionamento do app (como BrowserModule, FormsModule, HttpClientModule, etc.).
+
+O componente raiz (AppComponent) é inicializado. Ele serve como ponto de partida da interface, carregando outros componentes dentro dele.
+
+Os componentes controlam a exibição da interface através do template HTML, onde ocorre o data binding (ligação entre dados e visualização).
+
+O Angular usa diretivas (*ngIf, *ngFor, etc.) para controlar a estrutura e o comportamento do DOM com base nos dados do componente.
+
+Quando necessário, os componentes se comunicam com serviços (via injeção de dependência) para acessar lógica externa, como requisições HTTP ou regras de negócio.
+
+A navegação entre páginas é feita por meio de rotas definidas no AppRoutingModule, utilizando <router-outlet> para exibir o conteúdo da rota atual.
+
+Ao longo do tempo, o Angular monitora alterações nos dados (reatividade) e atualiza automaticamente a interface conforme necessário.
+
+O ciclo de vida dos componentes (ngOnInit, ngOnDestroy, etc.) permite executar ações em momentos específicos da existência do componente.
+
+Formulários e pipes são utilizados para entrada e exibição de dados com formatação dinâmica, mantendo a interface interativa e consistente.
