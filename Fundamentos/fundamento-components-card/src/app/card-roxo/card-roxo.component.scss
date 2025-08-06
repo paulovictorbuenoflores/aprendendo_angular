@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;600;800&family=Roboto:wght@100&display');
+
+.card{
+    max-width: 350px;
+    background-color: #ddbff3;
+    border-radius: 25px;
+    padding: 30px;
+    font-family: 'Poppins', sans-serif;
+
+    &__item {
+        padding: 10px;
+    }
+    &__plan{
+        font-size: 22px;
+    }
+    &__price{
+        font-weight: 600;
+        font-size: 40px;
+    }
+    &__button{
+        color: white;
+        text-align: center;
+        
+        background-color: #9806c5;
+        border-radius: 70px;
+        cursor: pointer;
+        margin-top: 16px;
+        font-size: 20px;
+        font-weight: bold;
+         padding: 3px ;
+         /* Efeito de flutuar */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  transform: translateY(0); /* posição inicial */
+  ///
+  
+
+    }
+    /* Quando o mouse passa por cima */
+    &__button:hover{
+        
+  transform: translateY(-3px); /* levanta */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3); /* sombra mais forte */}
+    
+
+ 
+}

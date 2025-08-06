@@ -1,0 +1,59 @@
+// .container {
+//   flex-direction: row;       /* padrão: da esquerda para a direita */
+//   flex-direction: row-reverse; /* da direita para a esquerda */
+//   flex-direction: column;    /* de cima para baixo */
+//   flex-direction: column-reverse; /* de baixo para cima */
+// }
+// .container {
+//   justify-content: flex-start;    /* início */
+//   justify-content: flex-end;      /* fim */
+//   justify-content: center;        /* centro */
+//   justify-content: space-between; /* espaço entre os itens */
+//   justify-content: space-around;  /* espaço ao redor dos itens */
+//   justify-content: space-evenly;  /* espaços iguais entre os itens */
+// }
+// .container {
+//   align-items: stretch;    /* padrão, estica os itens */
+//   align-items: flex-start; /* topo */
+//   align-items: flex-end;   /* base */
+//   align-items: center;     /* centro vertical */
+//   align-items: baseline;   /* alinha pela linha base do texto */
+// }
+// .container {
+//   flex-wrap: nowrap;     /* padrão */
+//   flex-wrap: wrap;       /* permite quebra */
+//   flex-wrap: wrap-reverse; /* quebra em sentido reverso */
+// }
+// .container {
+//   align-content: flex-start;
+//   align-content: flex-end;
+//   align-content: center;
+//   align-content: space-between;
+//   align-content: space-around;
+//   align-content: stretch; /* padrão */
+// }
+// .item {
+//   flex-grow: 1;   /* cresce para ocupar o espaço */
+//   flex-shrink: 1; /* encolhe se necessário */
+//   flex-basis: 100px; /* valor inicial do tamanho */
+// }
+// .item {
+//   flex: 1; /* equivale a flex-grow:1, flex-shrink:1, flex-basis:0% */
+// }
+// .item {
+//   align-self: center;
+// }
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin: 32px;
+//   height: 10px;
+}
+
+.item {
+  background: lightblue;
+  padding: 10px;
+}
